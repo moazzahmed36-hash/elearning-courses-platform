@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOTC | E-Learning Courses Platform</title>
+  <meta name="description" content="TOTC: an e-learning platform for programming courses, with course details, membership and checkout pages.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="./style/style3.css" rel="stylesheet">
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span></span>
+          TOTC
+        </a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a href="index.html">Home</a></li>
+            <li class="nav-item"><a href="./Cources.html">Courses</a></li>
+            <li class="nav-item"><a href="Coursedetails.html">Coursedetails</a></li>
+            <li class="nav-item"><a href="Blog.html">Blog</a></li>
+            <li class="nav-item"><a href="Membership.html">Membership </a></li>
+            <li class="nav-item"><a href="Checkout.html">Checkout </a></li>
+          </ul>
+          <div class="nav-auth">
+            <a href="login.html" class="btn btn-auth btn-auth-light">Login</a>
+            <a href="login.html" class="btn btn-auth btn-auth-outline">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container hero-body">
+      <div class="row align-items-center">
+        <div class="col-lg-5">
+          <h1 class="hero-title">
+            <span class="text-accent">Studying</span> Online is now much easier
+          </h1>
+          <p class="hero-text">TOTC is an interesting platform that will teach you in more an interactive
+            way</p>
+          <div class="hero-actions">
+            <a href="login.html" class="btn btn-cat">Join for free</a>
+            <a href="#" class="hero-watch">
+              <span> Watch how it works</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="hero-media">
+            <div class="hero-photo"><img src="images/girl.png" alt=""></div>
+            <div class="float-card float-card-assisted">
+              <span class="float-icon float-icon-blue"><i class="bi bi-calendar-check"></i></span>
+              <div>
+                <strong>250k</strong>
+                <p>Assisted Student</p>
+              </div>
+            </div>
+
+            <div class="float-card float-card-congrats">
+              <span class="float-icon float-icon-orange"><i class="bi bi-envelope-fill"></i></span>
+              <div>
+                <strong>Congratulations</strong>
+                <p>Your admission completed</p>
+              </div>
+            </div>
+
+            <div class="float-card float-card-class">
+              <div class="class-info">
+                <span class="img-placeholder avatar-sm"><img src="images/Ellipse.png" alt=""></span>
+                <div>
+                  <strong>User Experience Class</strong>
+                  <p>Today at 12.00 PM</p>
+                </div>
+              </div>
+              <a href="#" class="btn btn-join">Join Now</a>
+            </div>
+
+            <span class="float-icon float-icon-chart"><i class="bi bi-bar-chart-fill"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="section-title">Our Success</h2>
+      <p class="section-text mx-auto">Ornare id fames interdum porttitor nulla turpis etiam. Diam vitae
+        sollicitudin at nec nam et pharetra gravida. Adipiscing a quis ultrices eu ornare tristique vel nisl
+        orci.</p>
+
+      <div class="row">
+        <div class="col-6 col-md">
+          <div class="stat">
+            <span class="stat-number">15K+</span>
+            <span class="text-body-tertiary">Students</span>
+          </div>
+        </div>
+        <div class="col-6 col-md">
+          <div class="stat">
+            <span class="stat-number">75%</span>
+            <span class="text-body-tertiary">Total success</span>
+          </div>
+        </div>
+        <div class="col-6 col-md">
+          <div class="stat">
+            <span class="stat-number">35</span>
+            <span class="text-body-tertiary">Main questions</span>
+          </div>
+        </div>
+        <div class="col-6 col-md">
+          <div class="stat">
+            <span class="stat-number">26</span>
+            <span class="text-body-tertiary">Chief experts</span>
+          </div>
+        </div>
+        <div class="col-6 col-md">
+          <div class="stat">
+            <span class="stat-number">16</span>
+            <span class="text-body-tertiary">Years of experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-muted">
+    <div class="container text-center">
+      <h2 class="section-title">All-In-One <span class="text-accent-2">Cloud Software.</span></h2>
+      <p class="section-text mx-auto">TOTC is one powerful online software suite that combines all the tools
+        needed to run a successful school or office.</p>
+
+      <div class="row">
+        <div class="col-md-4">
+          <div class="feature-card">
+            <span class="feature-icon feature-icon-purple"><i class="bi bi-file-earmark-text-fill"></i></span>
+            <h3>Online Billing, Invoicing, &amp; Contracts</h3>
+            <p class="text-body-tertiary">Simple and secure control of your organization's financial and legal
+              transactions. Send
+              customized invoices and contracts</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card ">
+            <span class="feature-icon feature-icon-teal"><i class="bi bi-calendar3"></i></span>
+            <h3>Easy Scheduling &amp; Attendance Tracking</h3>
+            <p class="text-body-tertiary">Schedule and reserve classrooms at one campus or multiple campuses. Keep
+              detailed records
+              of student attendance</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <span class="feature-icon feature-icon-blue"><i class="bi bi-people-fill"></i></span>
+            <h3>Customer Tracking</h3>
+            <p class="text-body-tertiary">Automate and track emails to individuals or groups. Skilline's built-in system
+              helps
+              organize your organization</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="section-title">What is <span class="text-accent-2">TOTC?</span></h2>
+      <p class="section-text mx-auto">TOTC is a platform that allows educators to create online classes whereby
+        they can store the course materials online; manage assignments, quizzes and exams; monitor due
+        dates; grade results and provide students with feedback all in one place.</p>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="info-card">
+            <div class="info-photo"><img src="images/Rectangle 19.png" alt=""></div>
+            <div class="info-overlay">
+              <h3>FOR INSTRUCTORS</h3>
+              <a href="#" class="btn btn-info-card">Start a class today</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="info-card">
+            <div class="info-photo"><img src="images/Rectangle 21.png" alt=""> </div>
+            <div class="info-overlay">
+              <h3>FOR STUDENTS</h3>
+              <a href="#" class="btn btn-info-card btn-info-card-solid">Enter access code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-5">
+          <h2 class="section-title section-title-start">
+            <span class="fs-1 text"></span>
+            Everything you can do in a physical classroom,
+            <span class="text-accent-2">you can do with TOTC</span>
+          </h2>
+          <p class="section-text section-text-start">TOTC's school management software helps traditional
+            and online schools manage scheduling, attendance, payments and virtual classrooms all in one
+            secure cloud-based system.</p>
+          <a href="#" class="link-more">Learn more</a>
+        </div>
+        <div class="col-lg-7">
+          <div class="classroom-media">
+            <div class="classroom-photo"><img src="images/confident-teacher-explaining-lesson-pupils 1.png" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-intro text-center">
+    <span class="features-intro__eyebrow">Our <span class="features-intro__eyebrow--accent">Features</span></span>
+    <p class="features-intro__subtitle">This tiny paragraph explains how we make schooling effective</p>
+  </section>
+
+  <section class="feature-block container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 feature-block__media">
+        <div class="ui-card">
+          <div class="ui-card__avatars">
+            <div class="ui-avatar ui-avatar--sm"><img src="images/Mask Group(1).png" alt=""></div>
+            <div class="ui-avatar ui-avatar--sm"><img src="images/Mask Group(2).png" alt=""></div>
+            <div class="ui-avatar ui-avatar--lg"><img src="images/image 10.png" alt=""></div>
+            <div class="ui-avatar ui-avatar--sm"><img src="images/Mask Group(2).png" alt=""></div>
+            <div class="ui-avatar ui-avatar--lg"><img src="images/portrait-teacher-giving-online-class 1.png" alt="">
+            </div>
+          </div>
+          <div class="ui-card__actions">
+            <button class="btn-pill btn-pill--primary" type="button">Repeat</button>
+            <button class="btn-pill btn-pill--danger" type="button">End</button>
+          </div>
+          <span class="ui-card__blob ui-card__blob--top"></span>
+          <span class="ui-card__blob ui-card__blob--bottom"></span>
+        </div>
+      </div>
+      <div class="col-lg-6 feature-block__text">
+        <h2 class="feature-block__title">A <span class="feature-block__title--accent">user interface</span> designed for
+          the classroom</h2>
+        <ul class="feature-list">
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--blue "><i class="fa-solid fa-thumbs-up "></i></span>
+            <span>We've built our tools with the vision of teachers and students in mind</span>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--orange"><i class="fa-solid fa-check"
+                style="color: rgb(38, 209, 92);"></i></span>
+            <span>Modernized experience for versatile kinds of educators</span>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon feature-list__icon--teal"><i class="fa-solid fa-users"></i></span>
+            <span>Easily connect with a bunch of students and educators alike</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-block feature-block--reverse container">
+    <div class="row align-items-center flex-lg-row-reverse">
+      <div class="col-lg-5 feature-block__media">
+        <div class="portrait-frame"><img src="images/Group 122.png" alt=""></div>
+      </div>
+      <div class="col-lg-7 feature-block__text">
+        <h2 class="feature-block__title feature-block__title--full-accent">Tools For Teachers<br>And Learners</h2>
+        <p class="feature-block__desc">Everything teachers need to run their classrooms and reach their students,
+          whether they're teaching in-person, online, or a mix of both, all in one connected place.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-block container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 feature-block__media">
+        <div class="quiz-card">
+          <div class="quiz-card__header">
+            <span class="quiz-card__tag">Question 1</span>
+            <span class="quiz-card__close">&times;</span>
+          </div>
+          <p class="quiz-card__question">True or false? This play takes place in Italy</p>
+          <div class="quiz-card__photo"><img src="images/Mask Group.png" alt=""></div>
+          <div class="quiz-card__footer">
+            <span class="quiz-card__brand">EduDesk</span>
+            <span class="quiz-card__badge">community</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 feature-block__text">
+        <h2 class="feature-block__title feature-block__title--full-accent">Assessments,<br>Quizzes, Tests</h2>
+        <p class="feature-block__desc">Track learner performance with quizzes, tests, live sessions and more, then
+          review the results in a single dashboard built for busy educators.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-block feature-block--reverse container">
+    <div class="row align-items-center flex-lg-row-reverse">
+      <div class="col-lg-6 feature-block__media">
+        <div class="mgmt-card">
+          <div class="mgmt-card__row "><img src="images/Group 124.png" alt=""></div>
+        </div>
+      </div>
+      <div class="col-lg-6 feature-block__text">
+        <h2 class="feature-block__title feature-block__title--full-accent">Class Management<br>Tools for Educators</h2>
+        <p class="feature-block__desc">Communication scheduling and grading, all in one platform built to be flexible
+          for your classroom's needs and the way you already teach.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-block container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 feature-block__media">
+        <div class="chat-card">
+          <div class="">
+            <div class=" w-100 h-100"><img src="images/Group 106.png" alt=""></div>
+          </div>
+          <div class="chat-card__actions">
+            <button class="btn-pill btn-pill--danger" type="button">Reject</button>
+            <button class="btn-pill btn-pill--primary" type="button">Continue Session</button>
+          </div>
+          <span class="chat-card__ring"></span>
+        </div>
+      </div>
+      <div class="col-lg-6 feature-block__text">
+        <h2 class="feature-block__title feature-block__title--full-accent">One-on-One<br>Discussions</h2>
+        <p class="feature-block__desc">Teachers can require students to book one-on-one sessions for extra help and
+          personal guidance whenever it's needed.</p>
+      </div>
+    </div>
+    <div class="feature-block__cta-wrap text-center">
+      <button class="btn-outline-pill" type="button">Get started </button>
+    </div>
+  </section>
+
+  <section class="explore-section">
+    <div class="container">
+      <h2 class="explore-section__title">Explore Course</h2>
+      <p class="explore-section__subtitle">A collection of the best courses and lessons</p>
+
+
+      <div class="explore-row">
+        <div class="explore-row__head">
+          <span class="explore-row__cat"><span class="explore-row__cat-icon"><i class="fa-solid fa-palette"
+                style="color: rgb(59, 71, 62);"></i></span> Lorem Ipsum</span>
+          <a class="explore-row__link" href="#">See all &rarr;</a>
+        </div>
+        <div class="explore-row__track">
+          <span class="tag-pill tag-pill--orange">Web Design</span>
+          <span class="tag-pill tag-pill--purple">Marketing</span>
+          <span class="tag-pill tag-pill--yellow">Copywriting</span>
+          <span class="tag-pill tag-pill--green">Branding</span>
+          <span class="tag-pill tag-pill--blue">SEO</span>
+          <span class="tag-pill tag-pill--indigo">UX Research</span>
+          <span class="tag-pill tag-pill--teal">Coding</span>
+          <div class="course-card">
+            <div class="course-card__thumb"><img src="images/portrait-teacher-giving-online-class 1.png" alt=""><span
+                class="course-card__thumb-label">LOREM IPSUM</span></div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Integer id Orci Sed Ante Tincidunt</h3>
+              <p class="course-card__desc">One line description of the course goes right here for the reader</p>
+              <div class="course-card__meta">
+                <span class="course-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="course-card__price">$ 400</span>
+              </div>
+              <button class="btn-pill btn-pill--dark course-card__btn" type="button">Explore</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="explore-row">
+        <div class="explore-row__head">
+          <span class="explore-row__cat"><span class="explore-row__cat-icon"><i class="fa-solid fa-earth-americas"
+                style="color: rgb(59, 71, 62);"></i></span> Quisque Consequat</span>
+          <a class="explore-row__link" href="#">See all &rarr;</a>
+        </div>
+        <div class="explore-row__track">
+          <span class="tag-pill tag-pill--pink">Illustration</span>
+          <span class="tag-pill tag-pill--rose">Animation</span>
+          <span class="tag-pill tag-pill--brown">Photography</span>
+          <div class="course-card course-card--dark">
+            <div class="course-card__thumb course-card__thumb--dark"><img src="images/Mask Group.png" alt=""></div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Integer id Orci Sed Ante Tincidunt</h3>
+              <p class="course-card__desc">One line description of the course goes right here for the reader</p>
+              <div class="course-card__meta">
+                <span class="course-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="course-card__price">$ 450</span>
+              </div>
+              <button class="btn-pill btn-pill--dark course-card__btn" type="button">Explore</button>
+            </div>
+          </div>
+          <span class="tag-pill tag-pill--blue">Product Design</span>
+          <span class="tag-pill tag-pill--teal">3D Art</span>
+        </div>
+      </div>
+
+      <div class="explore-row">
+        <div class="explore-row__head">
+          <span class="explore-row__cat"><span class="explore-row__cat-icon"><i class="fa-solid fa-user"
+                style="color: rgb(59, 71, 62);"></i></span> Curabitur Faucibus</span>
+          <a class="explore-row__link" href="#">See all &rarr;</a>
+        </div>
+        <div class="explore-row__track">
+          <div class="course-card course-card--wide">
+            <div class="course-card__thumb"><img src="images/Rectangle 19.png" alt=""></div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Integer id Orci Sed Ante Tincidunt</h3>
+              <p class="course-card__desc">One line description of the course goes right here for the reader</p>
+              <div class="course-card__meta">
+                <span class="course-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="course-card__price">$ 500</span>
+              </div>
+              <button class="btn-pill btn-pill--dark course-card__btn" type="button">Explore</button>
+            </div>
+          </div>
+          <span class="tag-pill tag-pill--orange">Finance</span>
+          <span class="tag-pill tag-pill--purple">Leadership</span>
+          <span class="tag-pill tag-pill--yellow">Management</span>
+          <span class="tag-pill tag-pill--green">Sales</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonial-section container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 testimonial-section__text">
+        <span class="testimonial-section__rule"></span>
+        <h2 class="testimonial-section__title">What They Say?</h2>
+        <p class="testimonial-section__desc">TOTO has powered over 700 great learnings with our users across the world.
+          Some of the students and teachers were kindly asked for their opinion, so we asked them for their honest
+          feedback.</p>
+        <button class="btn-outline-pill" type="button">View all testimonials</button>
+      </div>
+      <div class="col-lg-6 testimonial-section__media">
+        <div class="testimonial-photo"><img src="images/ohh.png" alt="">
+          <div class="testimonial-photo__quote">
+            <p class="testimonial-photo__text">"This platform has completely changed the way I teach and connect with my
+              students, I couldn't be happier"</p>
+            <span class="testimonial-photo__author">Katie Rice</span>
+            <span class="testimonial-photo__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="news-section container">
+    <h2 class="news-section__title text-center">Latest News and Resources</h2>
+    <p class="news-section__subtitle text-center">Curated blog posts and resources from the TOTO editorial team</p>
+
+    <div class="row">
+      <div class="col-lg-6 news-feature">
+        <div class="news-feature__thumb"><img src="images/Group 40.png" alt="">
+          <span class="news-feature__tag">NEWS</span>
+        </div>
+        <h3 class="news-feature__title">Downside $5 million is looking for a Zoom-friendly edtech solution</h3>
+        <p class="news-feature__desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+      </div>
+      <div class="col-lg-6">
+        <div class="news-item">
+          <div class="news-item__thumb"><img src="images/Group 43.png" alt=""></div>
+          <div class="news-item__body">
+            <h4 class="news-item__title">Don't feel eager to close $2 million in Series A funding</h4>
+            <p class="news-item__desc">Lorem ipsum dolor sit amet consectetur</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-item__thumb"><img src="images/Group 43.png" alt=""></div>
+          <div class="news-item__body">
+            <h4 class="news-item__title">Excited entities on getting yellow-branded on Edboost</h4>
+            <p class="news-item__desc">Lorem ipsum dolor sit amet consectetur</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-item__thumb"><img src="images/Group 43.png" alt=""></div>
+          <div class="news-item__body">
+            <h4 class="news-item__title">Former Backbeat CEO raises $10m to help teachers everywhere</h4>
+            <p class="news-item__desc">Lorem ipsum dolor sit amet consectetur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container text-center">
+      <span class="site-footer__logo">TOTC</span>
+      <p class="site-footer__tagline">School goes here</p>
+      <div class="site-footer__newsletter">
+        <input class="site-footer__input" type="email" placeholder="Your Email">
+        <button class="btn-pill btn-pill--primary" type="button">Subscribe</button>
+      </div>
+      <div class="site-footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Conditions</a>
+      </div>
+      <span class="site-footer__copy">&copy; 2026 TOTC. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
